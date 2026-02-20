@@ -51,10 +51,10 @@ const Rides = () => {
                   </div>
                 </td>
                 <td>
-                  <div>Cust: {ride.userName || 'Unknown'}</div>
-                  <div style={{ fontSize: '0.85rem', color: '#64748b' }}>Drv: {ride.driverName || 'Finding...'}</div>
+                  <div>Cust: {ride.username || 'Unknown'}</div>
+                  <div style={{ fontSize: '0.85rem', color: '#64748b' }}>Drv: {ride.assignedDriverName || 'Finding...'}</div>
                 </td>
-                <td style={{ fontWeight: 'bold' }}>₹{ride.fareAmount}</td>
+                <td style={{ fontWeight: 'bold' }}>₹{(ride.estimatedPrice)}</td>
                 <td>
                   <span className={`badge ${getStatusColor(ride.status)}`}>
                     {ride.status}

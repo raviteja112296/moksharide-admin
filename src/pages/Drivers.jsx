@@ -57,7 +57,7 @@ const Drivers = () => {
                 <td>
                   <div>{driver.vehicleModel || 'Unknown Car'}</div>
                   <div style={{ fontSize: '0.85rem', background: '#f1f5f9', display: 'inline-block', padding: '2px 6px', borderRadius: '4px' }}>
-                    {driver.vehicleNumber}
+                    {driver.vehicle_type}
                   </div>
                 </td>
                 <td>
