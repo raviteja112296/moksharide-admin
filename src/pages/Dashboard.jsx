@@ -47,8 +47,8 @@ const Dashboard = () => {
         }
         
         // Calculate Total Revenue from completed rides
-        if (data.status === 'completed' && data.fare) {
-          revenue += Number(data.fare);
+        if (data.status === 'completed' && data.estimatedPrice) {
+          revenue += Number(data.estimatedPrice);
         }
 
         ridesData.push({ id: doc.id, ...data });
